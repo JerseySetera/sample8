@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtofGrillz - Design Your Grillz</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Urbanist:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">ArtofGrillz</a> </div>
+    </header>
+
+    <section id="configurator" class="configurator-section">
+        <div class="configurator-header">
+            <h2 class="section-title">Design Your Masterpiece</h2>
+            <div class="price-display">
+                Total: <span id="total-price">$0.00</span>
+            </div>
+        </div>
+
+        <div class="configurator-main">
+            <div class="teeth-preview-area">
+                <img id="grillz-preview" src="images/base_teeth.png" alt="Grillz Preview">
+                <div class="teeth-overlay" id="teeth-clickable-area">
+                </div>
+            </div>
+
+            <div class="customization-panel">
+                <div class="section-title">
+                    <h3>Selected Teeth: <span id="selected-teeth-count">0</span></h3>
+                    <button id="clear-selection" class="btn btn-secondary btn-small hidden">Clear Selection</button>
+                </div>
+
+                <div id="material-options" class="option-group hidden">
+                    <h4>1. Choose Material</h4>
+                    <div class="options-grid">
+                        <label><input type="radio" name="material" value="10k_yellow_gold" data-price="100"> 10K Yellow Gold</label>
+                        <label><input type="radio" name="material" value="14k_yellow_gold" data-price="150"> 14K Yellow Gold</label>
+                        <label><input type="radio" name="material" value="18k_yellow_gold" data-price="200"> 18K Yellow Gold</label>
+                        <label><input type="radio" name="material" value="platinum" data-price="300"> Platinum</label>
+                    </div>
+                </div>
+
+                <div id="stone-options" class="option-group hidden">
+                    <h4>2. Add Stones</h4>
+                    <div class="options-grid">
+                        <label><input type="radio" name="stones" value="no_stones" data-price="0"> No Stones</label>
+                        <label><input type="radio" name="stones" value="zirconia_pave" data-price="50"> Zirconia Pave</label>
+                        <label><input type="radio" name="stones" value="diamond_pave" data-price="200"> Diamond Pave</label>
+                    </div>
+                </div>
+
+                <div id="style-options" class="option-group hidden">
+                    <h4>3. Select Style</h4>
+                    <div class="options-grid">
+                        <label><input type="radio" name="style" value="classic_cap" data-price="0"> Classic Cap</label>
+                        <label><input type="radio" name="style" value="open_window" data-price="20"> Open Window</label>
+                        <label><input type="radio" name="style" value="fang" data-price="30"> Fang</label>
+                    </div>
+                </div>
+
+                <button id="add-to-cart-btn" class="btn btn-primary btn-large hidden">Add Design to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 ArtofGrillz. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script> </body>
+</html>
